@@ -337,3 +337,7 @@ The README is the fast path. Detailed guides live in `docs/*.md` and `.claude/do
 3. **Always verify** — Run tests/lint/build or provide manual steps
 4. **One bounded retry** — Triage → patch → verify once if it fails
 5. **No destructive commands** — Unless explicitly approved
+
+## claude-node
+
+[claude-node](https://github.com/claude-node/claude-node): claude-node: Python package for bridging Claude Code CLI via subprocess and stream-json
